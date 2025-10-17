@@ -42,8 +42,3 @@ This project utilizes the [IMDB 50K Movie Reviews dataset](https://www.kaggle.co
 7. **Prediction**:
    - Predict sentiment for new reviews.
    - Visualize results.
-
-## 🚀 How to Run
-1. Clone the repository:
-   ```bash
-   git clone <repository-url>
